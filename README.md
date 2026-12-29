@@ -32,9 +32,9 @@ Prices are suggested in USD. The links open marketplace searches. Check the crea
 
 Start here when a page overflows on a phone, a heading is hard to read or keyboard focus gets lost. Ask your agent to limit edits to that page and check the original links.
 
-**[▶ Watch the ReForma Lite demo](videos/ReForma-Lite-Demo.mp4)** · 32 seconds · Silent MP4
+**ReForma Lite demo** · 32 seconds · [Original MP4](videos/ReForma-Lite-Demo.mp4)
 
-[![Fix a mobile shop layout and test the quantity field](videos/ReForma-Lite-Demo.png)](videos/ReForma-Lite-Demo.mp4)
+![Fix a mobile shop layout and test the quantity field](videos/ReForma-Lite-Demo.gif)
 
 > Fix my portfolio at 320px. Keep the HTML and project links intact. Show me which CSS rule caused the overflow.
 
@@ -52,9 +52,9 @@ Explore the [original portfolio](demos/portfolio/before/index.html) and [revised
 
 Choose Pro when the same problem keeps coming back across pages. Trace the shared styles, agree on reusable components and check both reading directions.
 
-**[▶ Watch the ReForma Pro demo](videos/ReForma-Pro-Demo.mp4)** · 32 seconds · Silent MP4
+**ReForma Pro demo** · 32 seconds · [Original MP4](videos/ReForma-Pro-Demo.mp4)
 
-[![Compare light and dark themes, Arabic layouts and React filters](videos/ReForma-Pro-Demo.png)](videos/ReForma-Pro-Demo.mp4)
+![Compare light and dark themes, Arabic layouts and React filters](videos/ReForma-Pro-Demo.gif)
 
 > Compare the booking form and account settings. Unify field spacing, error states and focus styles across English and Arabic. Keep form submissions unchanged.
 
@@ -66,9 +66,9 @@ Choose Pro when the same problem keeps coming back across pages. Trace the share
 
 Choose Ultimate when a client needs to approve a direction, review evidence and understand how to recover selected edits. Capture the baseline before changing files.
 
-**[▶ Watch the ReForma Ultimate demo](videos/ReForma-Ultimate-Demo.mp4)** · 32 seconds · Silent MP4
+**ReForma Ultimate demo** · 32 seconds · [Original MP4](videos/ReForma-Ultimate-Demo.mp4)
 
-[![Choose a portfolio design, check eight screen widths and review the client handoff](videos/ReForma-Ultimate-Demo.png)](videos/ReForma-Ultimate-Demo.mp4)
+![Choose a portfolio design, check eight screen widths and review the client handoff](videos/ReForma-Ultimate-Demo.gif)
 
 > Compare two directions for our shop. Wait for approval, then check the chosen layout at eight widths and prepare a report with remaining risks.
 
