@@ -1,0 +1,70 @@
+body {
+  --ink: #132925;
+  --accent: #006560;
+  margin: auto;
+  max-inline-size: 80rem;
+  padding-inline: 5%;
+  color: var(--ink);
+  background: #faf9f2;
+  font: 1rem/1.5 Arial, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+header, nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .25rem 1.5rem;
+}
+
+header {
+  padding-block: 1rem;
+  border-bottom: 1px solid;
+}
+
+header strong { font-size: 1.25rem; letter-spacing: -.05em; }
+a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  color: inherit;
+  text-underline-offset: .3em;
+}
+a:hover { text-decoration-thickness: 3px; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+
+main { padding-block: clamp(2rem, 5vw, 5rem); }
+section small, article p {
+  font: .875rem/1.5 Consolas, monospace;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+h1, h2, p { margin: 0; }
+h1 { font-size: clamp(2rem, 1.8rem + 3vw, 3rem); letter-spacing: -.065em; }
+section p { max-inline-size: 27ch; font-size: 1.25rem; line-height: 1.35; }
+section a {
+  margin-block: 1.5rem 2rem;
+  background: var(--accent);
+  color: white;
+  padding: .25rem 1.25rem;
+  font-weight: bold;
+}
+section a:is(:hover, :active) { background: var(--ink); }
+
+/* A branching route for the Delta project, drawn in the existing artwork slot. */
+#work div {
+  aspect-ratio: 4 / 3;
+  background: var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Cg fill='none' stroke='%23faf9f2' stroke-width='14'%3E%3Cpath d='M150 320V190Q150 170 135 155L-20 0M200 320V-10M250 320V190Q250 170 265 155L420 0'/%3E%3Cpath d='M0 240H400' stroke-width='1' stroke-dasharray='4 4'/%3E%3C/g%3E%3Cg fill='%23ffb342' stroke='%23006560' stroke-width='6'%3E%3Ccircle cx='80' cy='100' r='20'/%3E%3Ccircle cx='200' cy='60' r='20'/%3E%3Ccircle cx='320' cy='100' r='20'/%3E%3C/g%3E%3C/svg%3E") center / cover;
+}
+#work h2 { margin-top: .75rem; font-size: 1.25rem; letter-spacing: -.035em; }
+footer { border-top: 1px solid; padding-block: 1.5rem; }
+
+@media (min-width: 48rem) {
+  main {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 4%;
+    align-items: center;
+  }
+}
