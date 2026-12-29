@@ -34,7 +34,7 @@ Start here when a page overflows on a phone, a heading is hard to read or keyboa
 
 **ReForma Lite demo** · 32 seconds · [Original MP4](videos/ReForma-Lite-Demo.mp4)
 
-![Fix a mobile shop layout and test the quantity field](videos/ReForma-Lite-Demo.gif)
+https://github.com/user-attachments/assets/483dc18e-bee3-48fa-90cd-3d587b668147
 
 > Fix my portfolio at 320px. Keep the HTML and project links intact. Show me which CSS rule caused the overflow.
 
@@ -54,7 +54,7 @@ Choose Pro when the same problem keeps coming back across pages. Trace the share
 
 **ReForma Pro demo** · 32 seconds · [Original MP4](videos/ReForma-Pro-Demo.mp4)
 
-![Compare light and dark themes, Arabic layouts and React filters](videos/ReForma-Pro-Demo.gif)
+https://github.com/user-attachments/assets/f7f6819a-4a2a-46bf-97ab-c2b2989dace7
 
 > Compare the booking form and account settings. Unify field spacing, error states and focus styles across English and Arabic. Keep form submissions unchanged.
 
@@ -68,7 +68,7 @@ Choose Ultimate when a client needs to approve a direction, review evidence and 
 
 **ReForma Ultimate demo** · 32 seconds · [Original MP4](videos/ReForma-Ultimate-Demo.mp4)
 
-![Choose a portfolio design, check eight screen widths and review the client handoff](videos/ReForma-Ultimate-Demo.gif)
+https://github.com/user-attachments/assets/ad7831c3-63df-46f4-af1d-5c6954a806d6
 
 > Compare two directions for our shop. Wait for approval, then check the chosen layout at eight widths and prepare a report with remaining risks.
 
